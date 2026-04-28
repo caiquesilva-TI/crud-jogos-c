@@ -2,28 +2,51 @@
 
 Sistema de gerenciamento de jogos desenvolvido em linguagem C utilizando lista encadeada e alocação dinâmica de memória.
 
-## Descrição
-Este projeto implementa um CRUD completo (Create, Read, Update, Delete) para gerenciamento de jogos, permitindo ao usuário interagir por meio de um menu no terminal.
+## Sobre o projeto
+Este projeto implementa um CRUD completo (Create, Read, Update, Delete) executado via terminal, permitindo o gerenciamento de jogos de forma dinâmica.
+
+O objetivo foi praticar conceitos fundamentais de estrutura de dados e manipulação de memória em C.
+
+---
 
 ## Funcionalidades
-- Inserir jogos
-- Listar jogos cadastrados
-- Buscar jogo por título
-- Remover jogo
-- Gerar relatório (jogo com maior nota)
+- Inserção de jogos
+- Listagem de jogos cadastrados
+- Busca por título
+- Remoção de jogos
+- Relatório: jogo com maior nota
+
+---
 
 ## Conceitos aplicados
-- Estrutura de dados: Lista encadeada
+- Lista encadeada
 - Ponteiros
-- Alocação dinâmica de memória (`malloc` e `free`)
-- Modularização de código (.h, .c, main)
+- Alocação dinâmica (`malloc` e `free`)
+- Modularização (`.h`, `.c`, `main`)
 - Manipulação de strings
+
+---
+
+## Demonstração
+
+### Menu
+![Menu](images/menu.png)
+
+### Cadastro
+![Cadastro](images/cadastro.png)
+
+### Listagem
+![Lista](images/lista.png)
+
+---
 
 ## Tecnologias
 - Linguagem C
 - GCC (MinGW)
 
-## ▶Como executar
+---
+
+## Como executar
 
 ### 1. Compilar
 ```bash
